@@ -15,6 +15,7 @@ const modalClose = document.getElementById("modal-close");
  * Renderiza las tarjetas de proyectos según el filtro y el idioma activos.
  */
 function renderProjects() {
+  projectsGrid.setAttribute("aria-busy", "true");
   const dict = translations[currentLang];
   const filtered =
     currentFilter === "all"
@@ -42,6 +43,7 @@ function renderProjects() {
     `
     )
     .join("");
+  projectsGrid.setAttribute("aria-busy", "false");
 }
 
 /**

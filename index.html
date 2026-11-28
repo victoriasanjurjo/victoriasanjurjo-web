@@ -84,8 +84,13 @@
           </div>
         </div>
 
-        <div id="projects-grid" class="projects-grid" aria-live="polite">
-          <!-- Renderizado dinámicamente desde src/js/projects.js -->
+        <div id="projects-grid" class="projects-grid" aria-live="polite" aria-busy="true">
+          <div class="project-card skeleton-card" aria-hidden="true">
+            <div class="skeleton-line skeleton-tag"></div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-text"></div>
+            <div class="skeleton-line skeleton-text short"></div>
+          </div>
         </div>
       </div>
     </section>
