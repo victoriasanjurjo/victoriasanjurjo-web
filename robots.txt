@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://victoriasanjurjo.vercel.app/sitemap.xml
