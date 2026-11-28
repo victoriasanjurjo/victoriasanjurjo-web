@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#faf9f6"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="none" stroke="#e4e0d8" stroke-width="2"/>
+  <rect x="96" y="104" width="72" height="72" rx="16" fill="#18181b"/>
+  <text x="132" y="148" dominant-baseline="middle" text-anchor="middle" fill="#faf9f6" font-family="Georgia, serif" font-size="32" font-weight="600">VS</text>
+  <text x="96" y="255" fill="#9a3412" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" letter-spacing="2">DESARROLLADORA DE SOFTWARE</text>
+  <text x="96" y="345" fill="#18181b" font-family="Georgia, serif" font-size="76" font-weight="400">Victoria Sanjurjo</text>
+  <text x="96" y="420" fill="#52525b" font-family="system-ui, -apple-system, sans-serif" font-size="30">Aplicaciones Web &amp; Android · Interfaces Accesibles</text>
+  <text x="96" y="520" fill="#18181b" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="500">github.com/victoriasanjurjo</text>
+</svg>
