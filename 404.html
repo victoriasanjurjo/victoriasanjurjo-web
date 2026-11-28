@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>404 — Página no encontrada | Victoria Sanjurjo</title>
+  <meta name="description" content="Página no encontrada en el portafolio de Victoria Sanjurjo. Vuelve al inicio para explorar sus proyectos.">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,6 +47,12 @@
     if (lang === "en") {
       document.documentElement.lang = "en";
       document.title = "404 — Page not found | Victoria Sanjurjo";
+      document
+        .querySelector('meta[name="description"]')
+        ?.setAttribute(
+          "content",
+          "Page not found on Victoria Sanjurjo's portfolio. Return home to explore her projects."
+        );
       document.getElementById("err-title").textContent = "Page not found.";
       document.getElementById("err-subtitle").textContent =
         "The page you are looking for does not exist or has been moved. You can return home to view my projects and contact details.";

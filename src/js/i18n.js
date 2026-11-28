@@ -40,6 +40,12 @@ export const translations = {
       proyectos: "Proyectos — Victoria Sanjurjo",
       "sobre-mi": "Sobre mí — Victoria Sanjurjo",
       contacto: "Contacto — Victoria Sanjurjo"
+    },
+    sectionDescriptions: {
+      inicio: "Portafolio personal de Victoria Sanjurjo. Desarrollo de aplicaciones web y Android, interfaces accesibles y arquitectura limpia.",
+      proyectos: "Proyectos destacados de Victoria Sanjurjo, incluyendo RutARTINA y soluciones web orientadas a resolver problemas reales.",
+      "sobre-mi": "Conoce el perfil profesional de Victoria Sanjurjo, sus tecnologías habituales y su prioridad en la privacidad de los usuarios.",
+      contacto: "Contacta con Victoria Sanjurjo por correo, GitHub o LinkedIn para proyectos y oportunidades laborales."
     }
   },
   en: {
@@ -80,6 +86,12 @@ export const translations = {
       proyectos: "Projects — Victoria Sanjurjo",
       "sobre-mi": "About me — Victoria Sanjurjo",
       contacto: "Contact — Victoria Sanjurjo"
+    },
+    sectionDescriptions: {
+      inicio: "Personal portfolio of Victoria Sanjurjo. Web and Android application development, accessible interfaces, and clean architecture.",
+      proyectos: "Featured projects by Victoria Sanjurjo, including RutARTINA and web solutions built to solve real problems.",
+      "sobre-mi": "Learn about Victoria Sanjurjo's profile, core technologies, and user privacy-first approach.",
+      contacto: "Get in touch with Victoria Sanjurjo via email, GitHub, or LinkedIn for projects and job opportunities."
     }
   }
 };
@@ -87,6 +99,10 @@ export const translations = {
 export function updateDocumentTitle(lang, sectionId = "inicio") {
   const dict = translations[lang] || translations.es;
   document.title = dict.sectionTitles?.[sectionId] || dict.pageTitle;
+  const metaDesc = document.querySelector('meta[name="description"]');
+  if (metaDesc && dict.sectionDescriptions?.[sectionId]) {
+    metaDesc.setAttribute("content", dict.sectionDescriptions[sectionId]);
+  }
 }
 
 /**
