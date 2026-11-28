@@ -192,6 +192,7 @@ if (contactForm) {
       if (!response.ok) throw new Error("Request failed");
       formStatus.textContent = dict.formSuccess;
       contactForm.reset();
+      window.location.href = "/thank-you.html";
     } catch {
       formStatus.textContent = dict.formError;
     } finally {
