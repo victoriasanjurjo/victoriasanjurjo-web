@@ -18,6 +18,6 @@ export const projects = [
     },
     stack: ["HTML5", "CSS3", "JavaScript", "REST API", "SQLite"],
     demoUrl: "https://github.com/victoriasanjurjo",
-    repoUrl: "https://github.com/victoriasanjurjo"
+    repoUrl: "https://github.com/victoriasanjurjo/RutARTINA"
   }
 ];
