@@ -23,9 +23,9 @@ export const translations = {
     aboutKicker: "Perfil",
     aboutTitle: "Sobre mí",
     aboutP1:
-      "Disfruto transformar ideas complejas en experiencias web simples y mantenibles. Trabajo con foco en la calidad del código, la accesibilidad y el rendimiento desde el primer boceto hasta el despliegue.",
+      "Disfruto transformar ideas complejas en experiencias web y aplicaciones Android simples y mantenibles. Trabajo con foco en la calidad del código, la accesibilidad y el rendimiento desde el primer boceto hasta el despliegue.",
     aboutP2:
-      "Actualmente exploro nuevas formas de combinar diseño editorial, automatización y herramientas para desarrolladores.",
+      "Mi prioridad por encima de todo es la privacidad de los clientes y usuarios, diseñando soluciones que respetan y protegen sus datos en cada etapa.",
     skillsTitle: "Tecnologías habituales",
     contactKicker: "Contacto",
     contactTitle: "¿Trabajamos juntas?",
@@ -57,9 +57,9 @@ export const translations = {
     aboutKicker: "Profile",
     aboutTitle: "About me",
     aboutP1:
-      "I enjoy turning complex ideas into simple, maintainable web experiences. I focus on code quality, accessibility, and performance from initial sketch to deployment.",
+      "I enjoy turning complex ideas into simple, maintainable web experiences and Android applications. I focus on code quality, accessibility, and performance from initial sketch to deployment.",
     aboutP2:
-      "Currently exploring new ways to combine editorial design, automation, and developer tooling.",
+      "Above all, my priority is client and user privacy, designing solutions that respect and protect their data at every stage.",
     skillsTitle: "Core Technologies",
     contactKicker: "Contact",
     contactTitle: "Let's work together",
