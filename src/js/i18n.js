@@ -32,7 +32,7 @@ export const translations = {
     contactDesc:
       "Si tienes un proyecto en mente, una oportunidad laboral o simplemente quieres charlar sobre tecnología, escríbeme.",
     footerNote: "Diseñado y desarrollado con código limpio.",
-    modalDemo: "Ver demo",
+    modalDemo: "Ir a la web",
     modalRepo: "Código fuente",
     pageTitle: "Victoria Sanjurjo — Desarrolladora de Software"
   },
@@ -66,7 +66,7 @@ export const translations = {
     contactDesc:
       "If you have a project in mind, a job opportunity, or simply want to chat about technology, feel free to reach out.",
     footerNote: "Designed and built with clean code.",
-    modalDemo: "Live demo",
+    modalDemo: "Visit website",
     modalRepo: "Source code",
     pageTitle: "Victoria Sanjurjo — Software Developer"
   }

@@ -17,7 +17,7 @@ export const projects = [
       en: "Enables trip planning between two points in Argentina by calculating distance, fuel consumption, and estimated costs. Features a custom database of car and motorcycle makes/models integrated with an Argentine government energy data endpoint."
     },
     stack: ["HTML5", "CSS3", "JavaScript", "REST API", "SQLite"],
-    demoUrl: "https://github.com/victoriasanjurjo",
+    demoUrl: "https://rutartina.vercel.app",
     repoUrl: "https://github.com/victoriasanjurjo/RutARTINA"
   }
 ];
