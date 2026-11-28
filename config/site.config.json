@@ -1,0 +1,14 @@
+{
+  "author": "Victoria Sanjurjo",
+  "role": {
+    "es": "Desarrolladora de Software",
+    "en": "Software Developer"
+  },
+  "defaultLang": "es",
+  "supportedLangs": ["es", "en"],
+  "email": "hola@victoriasanjurjo.dev",
+  "social": {
+    "github": "https://github.com/victoriasanjurjo",
+    "linkedin": "https://linkedin.com/in/victoriasanjurjo"
+  }
+}

@@ -1,0 +1,96 @@
+/**
+ * Diccionario de traducciones ES / EN para la interfaz estática.
+ */
+export const translations = {
+  es: {
+    skipLink: "Saltar al contenido principal",
+    navProjects: "Proyectos",
+    navAbout: "Sobre mí",
+    navContact: "Contacto",
+    heroEyebrow: "Desarrolladora de Software · Disponible para proyectos",
+    heroTitle: "Construyo productos digitales claros, rápidos y bien diseñados.",
+    heroSubtitle:
+      "Soy Victoria Sanjurjo. Me especializo en desarrollo web moderno, interfaces accesibles y arquitectura limpia orientada a resolver problemas reales.",
+    heroCtaPrimary: "Ver proyectos",
+    heroCtaSecondary: "Hablemos",
+    projectsKicker: "Selección",
+    projectsTitle: "Proyectos destacados",
+    filterAll: "Todos",
+    filterWeb: "Web",
+    filterBackend: "Backend",
+    filterTools: "Herramientas",
+    viewDetails: "Ver detalles →",
+    aboutKicker: "Perfil",
+    aboutTitle: "Sobre mí",
+    aboutP1:
+      "Disfruto transformar ideas complejas en experiencias web simples y mantenibles. Trabajo con foco en la calidad del código, la accesibilidad y el rendimiento desde el primer boceto hasta el despliegue.",
+    aboutP2:
+      "Actualmente exploro nuevas formas de combinar diseño editorial, automatización y herramientas para desarrolladores.",
+    skillsTitle: "Tecnologías habituales",
+    contactKicker: "Contacto",
+    contactTitle: "¿Trabajamos juntas?",
+    contactDesc:
+      "Si tienes un proyecto en mente, una oportunidad laboral o simplemente quieres charlar sobre tecnología, escríbeme.",
+    footerNote: "Diseñado y desarrollado con código limpio.",
+    modalDemo: "Ver demo",
+    modalRepo: "Código fuente",
+    pageTitle: "Victoria Sanjurjo — Desarrolladora de Software"
+  },
+  en: {
+    skipLink: "Skip to main content",
+    navProjects: "Projects",
+    navAbout: "About",
+    navContact: "Contact",
+    heroEyebrow: "Software Developer · Available for projects",
+    heroTitle: "I build clear, fast, and thoughtfully designed digital products.",
+    heroSubtitle:
+      "I'm Victoria Sanjurjo. I specialize in modern web development, accessible interfaces, and clean architecture focused on solving real problems.",
+    heroCtaPrimary: "View projects",
+    heroCtaSecondary: "Let's talk",
+    projectsKicker: "Selected Work",
+    projectsTitle: "Featured Projects",
+    filterAll: "All",
+    filterWeb: "Web",
+    filterBackend: "Backend",
+    filterTools: "Tools",
+    viewDetails: "View details →",
+    aboutKicker: "Profile",
+    aboutTitle: "About me",
+    aboutP1:
+      "I enjoy turning complex ideas into simple, maintainable web experiences. I focus on code quality, accessibility, and performance from initial sketch to deployment.",
+    aboutP2:
+      "Currently exploring new ways to combine editorial design, automation, and developer tooling.",
+    skillsTitle: "Core Technologies",
+    contactKicker: "Contact",
+    contactTitle: "Let's work together",
+    contactDesc:
+      "If you have a project in mind, a job opportunity, or simply want to chat about technology, feel free to reach out.",
+    footerNote: "Designed and built with clean code.",
+    modalDemo: "Live demo",
+    modalRepo: "Source code",
+    pageTitle: "Victoria Sanjurjo — Software Developer"
+  }
+};
+
+/**
+ * Aplica el idioma seleccionado al documento y actualiza los nodos con [data-i18n].
+ * @param {"es"|"en"} lang
+ */
+export function applyLanguage(lang) {
+  const dict = translations[lang] || translations.es;
+  document.documentElement.lang = lang;
+  document.title = dict.pageTitle;
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    if (dict[key]) {
+      el.textContent = dict[key];
+    }
+  });
+
+  document.querySelectorAll("[data-lang-label]").forEach((el) => {
+    el.classList.toggle("active", el.getAttribute("data-lang-label") === lang);
+  });
+
+  localStorage.setItem("vs_lang", lang);
+}

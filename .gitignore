@@ -1,0 +1,17 @@
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Logs y temporales
+*.log
+tmp/
+temp/
+.cache/
+
+# Entornos y dependencias (por si se añaden herramientas locales)
+node_modules/
+.venv/
+__pycache__/

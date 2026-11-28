@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Victoria Sanjurjo — Desarrolladora de Software</title>
+  <meta name="description" content="Portafolio personal de Victoria Sanjurjo. Proyectos de desarrollo web, aplicaciones y herramientas de software.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Victoria Sanjurjo">
+        <span class="brand-mark">VS</span>
+        <span class="brand-name">Victoria Sanjurjo</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#proyectos" data-i18n="navProjects">Proyectos</a></li>
+          <li><a href="#sobre-mi" data-i18n="navAbout">Sobre mí</a></li>
+          <li><a href="#contacto" data-i18n="navContact">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Cambiar idioma">
+          <span data-lang-label="es" class="active">ES</span>
+          <span aria-hidden="true">/</span>
+          <span data-lang-label="en">EN</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="inicio" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow" data-i18n="heroEyebrow">Desarrolladora de Software · Disponible para proyectos</p>
+        <h1 class="hero-title" data-i18n="heroTitle">
+          Construyo productos digitales claros, rápidos y bien diseñados.
+        </h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          Soy Victoria Sanjurjo. Me especializo en desarrollo web moderno, interfaces accesibles y arquitectura limpia orientada a resolver problemas reales.
+        </p>
+        <div class="hero-cta">
+          <a href="#proyectos" class="btn btn-primary" data-i18n="heroCtaPrimary">Ver proyectos</a>
+          <a href="#contacto" class="btn btn-secondary" data-i18n="heroCtaSecondary">Hablemos</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section projects-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker" data-i18n="projectsKicker">Selección</p>
+            <h2 class="section-title" data-i18n="projectsTitle">Proyectos destacados</h2>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="Filtrar proyectos por categoría">
+            <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all" data-i18n="filterAll">Todos</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="web" data-i18n="filterWeb">Web</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="backend" data-i18n="filterBackend">Backend</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="tools" data-i18n="filterTools">Herramientas</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid" aria-live="polite">
+          <!-- Renderizado dinámicamente desde src/js/projects.js -->
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section about-section">
+      <div class="container about-grid">
+        <div>
+          <p class="section-kicker" data-i18n="aboutKicker">Perfil</p>
+          <h2 class="section-title" data-i18n="aboutTitle">Sobre mí</h2>
+        </div>
+        <div class="about-body">
+          <p data-i18n="aboutP1">
+            Disfruto transformar ideas complejas en experiencias web simples y mantenibles. Trabajo con foco en la calidad del código, la accesibilidad y el rendimiento desde el primer boceto hasta el despliegue.
+          </p>
+          <p data-i18n="aboutP2">
+            Actualmente exploro nuevas formas de combinar diseño editorial, automatización y herramientas para desarrolladores.
+          </p>
+          <div class="skills-block">
+            <h3 class="skills-title" data-i18n="skillsTitle">Tecnologías habituales</h3>
+            <ul class="skills-list">
+              <li>HTML5 / CSS3</li>
+              <li>JavaScript / TypeScript</li>
+              <li>Python</li>
+              <li>Node.js</li>
+              <li>SQL / PostgreSQL</li>
+              <li>Git / CI/CD</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact-section">
+      <div class="container contact-inner">
+        <p class="section-kicker" data-i18n="contactKicker">Contacto</p>
+        <h2 class="section-title" data-i18n="contactTitle">¿Trabajamos juntas?</h2>
+        <p class="contact-desc" data-i18n="contactDesc">
+          Si tienes un proyecto en mente, una oportunidad laboral o simplemente quieres charlar sobre tecnología, escríbeme.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:hola@victoriasanjurjo.dev" class="btn btn-primary">hola@victoriasanjurjo.dev</a>
+          <a href="https://github.com/victoriasanjurjo" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+          <a href="https://linkedin.com/in/victoriasanjurjo" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Victoria Sanjurjo</p>
+      <p data-i18n="footerNote">Diseñado y desarrollado con código limpio.</p>
+    </div>
+  </footer>
+
+  <dialog id="project-modal" class="project-modal" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <div class="modal-header">
+        <span id="modal-category" class="project-tag"></span>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Cerrar">✕</button>
+      </div>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-desc" class="modal-desc"></p>
+      <div id="modal-stack" class="project-stack"></div>
+      <div class="modal-actions">
+        <a id="modal-demo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="modalDemo">Ver demo</a>
+        <a id="modal-repo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="modalRepo">Código fuente</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="src/js/main.js"></script>
+</body>
+</html>
