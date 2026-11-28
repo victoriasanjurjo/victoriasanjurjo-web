@@ -34,7 +34,13 @@ export const translations = {
     footerNote: "Diseñado y desarrollado con código limpio.",
     modalDemo: "Ir a la web",
     modalRepo: "Código fuente",
-    pageTitle: "Victoria Sanjurjo — Desarrolladora de Software"
+    pageTitle: "Victoria Sanjurjo — Desarrolladora de Software",
+    sectionTitles: {
+      inicio: "Victoria Sanjurjo — Desarrolladora de Software",
+      proyectos: "Proyectos — Victoria Sanjurjo",
+      "sobre-mi": "Sobre mí — Victoria Sanjurjo",
+      contacto: "Contacto — Victoria Sanjurjo"
+    }
   },
   en: {
     skipLink: "Skip to main content",
@@ -68,18 +74,30 @@ export const translations = {
     footerNote: "Designed and built with clean code.",
     modalDemo: "Visit website",
     modalRepo: "Source code",
-    pageTitle: "Victoria Sanjurjo — Software Developer"
+    pageTitle: "Victoria Sanjurjo — Software Developer",
+    sectionTitles: {
+      inicio: "Victoria Sanjurjo — Software Developer",
+      proyectos: "Projects — Victoria Sanjurjo",
+      "sobre-mi": "About me — Victoria Sanjurjo",
+      contacto: "Contact — Victoria Sanjurjo"
+    }
   }
 };
+
+export function updateDocumentTitle(lang, sectionId = "inicio") {
+  const dict = translations[lang] || translations.es;
+  document.title = dict.sectionTitles?.[sectionId] || dict.pageTitle;
+}
 
 /**
  * Aplica el idioma seleccionado al documento y actualiza los nodos con [data-i18n].
  * @param {"es"|"en"} lang
+ * @param {string} [sectionId]
  */
-export function applyLanguage(lang) {
+export function applyLanguage(lang, sectionId = "inicio") {
   const dict = translations[lang] || translations.es;
   document.documentElement.lang = lang;
-  document.title = dict.pageTitle;
+  updateDocumentTitle(lang, sectionId);
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");

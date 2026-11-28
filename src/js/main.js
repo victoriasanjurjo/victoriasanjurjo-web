@@ -1,8 +1,9 @@
-import { applyLanguage, translations } from "./i18n.js";
+import { applyLanguage, translations, updateDocumentTitle } from "./i18n.js";
 import { projects } from "./projects.js";
 
 let currentLang = localStorage.getItem("vs_lang") === "en" ? "en" : "es";
 let currentFilter = "all";
+let currentSection = window.location.hash.replace("#", "") || "inicio";
 
 const projectsGrid = document.getElementById("projects-grid");
 const filterButtons = document.querySelectorAll(".filter-btn");
@@ -66,7 +67,7 @@ function openProjectModal(projectId) {
 // Cambio de idioma
 langToggle.addEventListener("click", () => {
   currentLang = currentLang === "es" ? "en" : "es";
-  applyLanguage(currentLang);
+  applyLanguage(currentLang, currentSection);
   renderProjects();
 });
 
@@ -99,7 +100,29 @@ modal.addEventListener("click", (event) => {
   }
 });
 
+// Meta title dinámico por sección visible
+const sections = document.querySelectorAll("main section[id]");
+const sectionObserver = new IntersectionObserver(
+  (entries) => {
+    const visible = entries.find((entry) => entry.isIntersecting);
+    if (visible) {
+      currentSection = visible.target.id;
+      updateDocumentTitle(currentLang, currentSection);
+    }
+  },
+  { rootMargin: "-35% 0px -55% 0px" }
+);
+sections.forEach((section) => sectionObserver.observe(section));
+
+window.addEventListener("hashchange", () => {
+  const hash = window.location.hash.replace("#", "");
+  if (hash) {
+    currentSection = hash;
+    updateDocumentTitle(currentLang, currentSection);
+  }
+});
+
 // Inicialización
 document.getElementById("year").textContent = String(new Date().getFullYear());
-applyLanguage(currentLang);
+applyLanguage(currentLang, currentSection);
 renderProjects();
