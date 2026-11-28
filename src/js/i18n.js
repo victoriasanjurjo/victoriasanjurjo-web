@@ -10,7 +10,7 @@ export const translations = {
     heroEyebrow: "Desarrolladora de Software · Disponible para proyectos",
     heroTitle: "Construyo productos digitales claros, rápidos y bien diseñados.",
     heroSubtitle:
-      "Soy Victoria Sanjurjo. Me especializo en desarrollo web moderno, interfaces accesibles y arquitectura limpia orientada a resolver problemas reales.",
+      "Soy Victoria Sanjurjo. Me especializo en desarrollo de aplicaciones web y aplicaciones Android, interfaces accesibles y arquitectura limpia orientada a resolver problemas reales.",
     heroCtaPrimary: "Ver proyectos",
     heroCtaSecondary: "Hablemos",
     projectsKicker: "Selección",
@@ -44,7 +44,7 @@ export const translations = {
     heroEyebrow: "Software Developer · Available for projects",
     heroTitle: "I build clear, fast, and thoughtfully designed digital products.",
     heroSubtitle:
-      "I'm Victoria Sanjurjo. I specialize in modern web development, accessible interfaces, and clean architecture focused on solving real problems.",
+      "I'm Victoria Sanjurjo. I specialize in web and Android application development, accessible interfaces, and clean architecture focused on solving real problems.",
     heroCtaPrimary: "View projects",
     heroCtaSecondary: "Let's talk",
     projectsKicker: "Selected Work",
