@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — Victoria Sanjurjo</title>
+  <meta name="description" content="Política de privacidad del portafolio personal de Victoria Sanjurjo.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/favicon.svg">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="Victoria Sanjurjo">
+        <span class="brand-mark">VS</span>
+        <span class="brand-name">Victoria Sanjurjo</span>
+      </a>
+      <div class="header-actions">
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Cambiar idioma">
+          <span data-lang-label="es" class="active">ES</span>
+          <span aria-hidden="true">/</span>
+          <span data-lang-label="en">EN</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container hero-content">
+        <p class="section-kicker" id="pp-kicker">Legal</p>
+        <h1 class="hero-title" id="pp-title">Política de Privacidad</h1>
+        <p class="hero-subtitle" id="pp-updated">Última actualización: noviembre de 2026</p>
+
+        <div class="about-body">
+          <h2 id="pp-h1">1. Sin cookies ni rastreo</h2>
+          <p id="pp-p1">
+            Este sitio web no utiliza cookies publicitarias, píxeles de seguimiento ni herramientas de analítica de terceros. Tu navegación es completamente privada.
+          </p>
+
+          <h2 id="pp-h2">2. Preferencia de idioma</h2>
+          <p id="pp-p2">
+            La única información almacenada localmente en tu navegador es tu preferencia de idioma (ES / EN) mediante localStorage, con el único fin de mantener la interfaz en el idioma que elegiste.
+          </p>
+
+          <h2 id="pp-h3">3. Formulario de contacto</h2>
+          <p id="pp-p3">
+            Si decides enviar un mensaje a través del formulario de contacto, tu nombre, correo electrónico y mensaje se envían mediante FormSubmit directamente a vicky.sanjurjo.isla@gmail.com exclusivamente para responder a tu consulta. No se comparten ni venden a terceros.
+          </p>
+
+          <h2 id="pp-h4">4. Tus derechos</h2>
+          <p id="pp-p4">
+            Puedes solicitar el acceso, rectificación o eliminación de cualquier comunicación enviada escribiendo a vicky.sanjurjo.isla@gmail.com.
+          </p>
+        </div>
+
+        <div class="hero-cta" style="margin-top: 2.5rem;">
+          <a href="/" class="btn btn-primary" id="pp-back">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Victoria Sanjurjo</p>
+    </div>
+  </footer>
+
+  <script>
+    const copy = {
+      es: {
+        title: "Política de Privacidad — Victoria Sanjurjo",
+        desc: "Política de privacidad del portafolio personal de Victoria Sanjurjo.",
+        kicker: "Legal",
+        heading: "Política de Privacidad",
+        updated: "Última actualización: noviembre de 2026",
+        h1: "1. Sin cookies ni rastreo",
+        p1: "Este sitio web no utiliza cookies publicitarias, píxeles de seguimiento ni herramientas de analítica de terceros. Tu navegación es completamente privada.",
+        h2: "2. Preferencia de idioma",
+        p2: "La única información almacenada localmente en tu navegador es tu preferencia de idioma (ES / EN) mediante localStorage, con el único fin de mantener la interfaz en el idioma que elegiste.",
+        h3: "3. Formulario de contacto",
+        p3: "Si decides enviar un mensaje a través del formulario de contacto, tu nombre, correo electrónico y mensaje se envían mediante FormSubmit directamente a vicky.sanjurjo.isla@gmail.com exclusivamente para responder a tu consulta. No se comparten ni venden a terceros.",
+        h4: "4. Tus derechos",
+        p4: "Puedes solicitar el acceso, rectificación o eliminación de cualquier comunicación enviada escribiendo a vicky.sanjurjo.isla@gmail.com.",
+        back: "Volver al inicio"
+      },
+      en: {
+        title: "Privacy Policy — Victoria Sanjurjo",
+        desc: "Privacy policy for Victoria Sanjurjo's personal portfolio.",
+        kicker: "Legal",
+        heading: "Privacy Policy",
+        updated: "Last updated: November 2026",
+        h1: "1. No cookies or tracking",
+        p1: "This website does not use advertising cookies, tracking pixels, or third-party analytics tools. Your browsing remains completely private.",
+        h2: "2. Language preference",
+        p2: "The only data stored locally in your browser is your language preference (ES / EN) via localStorage, solely to keep the interface in your chosen language.",
+        h3: "3. Contact form",
+        p3: "If you choose to send a message through the contact form, your name, email address, and message are delivered via FormSubmit directly to vicky.sanjurjo.isla@gmail.com exclusively to reply to your inquiry. They are never shared or sold to third parties.",
+        h4: "4. Your rights",
+        p4: "You may request access to, correction, or deletion of any communication sent by writing to vicky.sanjurjo.isla@gmail.com.",
+        back: "Back to home"
+      }
+    };
+
+    let lang = localStorage.getItem("vs_lang") === "en" ? "en" : "es";
+
+    function render(current) {
+      const t = copy[current];
+      document.documentElement.lang = current;
+      document.title = t.title;
+      document.querySelector('meta[name="description"]')?.setAttribute("content", t.desc);
+      document.getElementById("pp-kicker").textContent = t.kicker;
+      document.getElementById("pp-title").textContent = t.heading;
+      document.getElementById("pp-updated").textContent = t.updated;
+      document.getElementById("pp-h1").textContent = t.h1;
+      document.getElementById("pp-p1").textContent = t.p1;
+      document.getElementById("pp-h2").textContent = t.h2;
+      document.getElementById("pp-p2").textContent = t.p2;
+      document.getElementById("pp-h3").textContent = t.h3;
+      document.getElementById("pp-p3").textContent = t.p3;
+      document.getElementById("pp-h4").textContent = t.h4;
+      document.getElementById("pp-p4").textContent = t.p4;
+      document.getElementById("pp-back").textContent = t.back;
+      document.querySelectorAll("[data-lang-label]").forEach((el) => {
+        el.classList.toggle("active", el.getAttribute("data-lang-label") === current);
+      });
+      localStorage.setItem("vs_lang", current);
+    }
+
+    document.getElementById("lang-toggle").addEventListener("click", () => {
+      lang = lang === "es" ? "en" : "es";
+      render(lang);
+    });
+
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+    render(lang);
+  </script>
+</body>
+</html>
