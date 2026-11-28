@@ -42,7 +42,9 @@ export const translations = {
     errEmailRequired: "Por favor, ingresa tu email.",
     errEmailInvalid: "Ingresa un formato de email válido.",
     errMessageRequired: "Por favor, escribe un mensaje.",
-    formSuccess: "Abriendo tu cliente de correo...",
+    formSending: "Enviando...",
+    formSuccess: "¡Mensaje enviado! Te responderé pronto.",
+    formError: "No se pudo enviar el mensaje. Intenta nuevamente.",
     pageTitle: "Victoria Sanjurjo — Desarrolladora de Software",
     sectionTitles: {
       inicio: "Victoria Sanjurjo — Desarrolladora de Software",
@@ -97,7 +99,9 @@ export const translations = {
     errEmailRequired: "Please enter your email.",
     errEmailInvalid: "Please enter a valid email address.",
     errMessageRequired: "Please write a message.",
-    formSuccess: "Opening your email client...",
+    formSending: "Sending...",
+    formSuccess: "Message sent! I'll get back to you soon.",
+    formError: "Could not send message. Please try again.",
     pageTitle: "Victoria Sanjurjo — Software Developer",
     sectionTitles: {
       inicio: "Victoria Sanjurjo — Software Developer",

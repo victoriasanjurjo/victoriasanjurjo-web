@@ -160,7 +160,7 @@ if (contactForm) {
     });
   });
 
-  contactForm.addEventListener("submit", (event) => {
+  contactForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     const isValid = Array.from(inputs).every((input) => validateField(input));
     if (!isValid) {
@@ -169,11 +169,34 @@ if (contactForm) {
       return;
     }
 
-    const name = encodeURIComponent(contactForm.name.value.trim());
-    const email = encodeURIComponent(contactForm.email.value.trim());
-    const message = encodeURIComponent(contactForm.message.value.trim());
-    formStatus.textContent = translations[currentLang].formSuccess;
-    window.location.href = `mailto:vicky.sanjurjo.isla@gmail.com?subject=Contacto%20web%20-%20${name}&body=De:%20${name}%20(${email})%0A%0A${message}`;
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
+    const dict = translations[currentLang];
+    submitBtn.disabled = true;
+    formStatus.textContent = dict.formSending;
+
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/vicky.sanjurjo.isla@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: JSON.stringify({
+          name: contactForm.name.value.trim(),
+          email: contactForm.email.value.trim(),
+          message: contactForm.message.value.trim(),
+          _subject: "Nuevo mensaje desde tu web personal"
+        })
+      });
+
+      if (!response.ok) throw new Error("Request failed");
+      formStatus.textContent = dict.formSuccess;
+      contactForm.reset();
+    } catch {
+      formStatus.textContent = dict.formError;
+    } finally {
+      submitBtn.disabled = false;
+    }
   });
 }
 
