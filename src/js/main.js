@@ -124,6 +124,59 @@ window.addEventListener("hashchange", () => {
   }
 });
 
+// Validación y estados de error del formulario de contacto
+const contactForm = document.getElementById("contact-form");
+const formStatus = document.getElementById("form-status");
+
+function validateField(input) {
+  const dict = translations[currentLang];
+  const field = input.closest(".form-field");
+  const errorEl = field.querySelector(".field-error");
+  const value = input.value.trim();
+  let errorMsg = "";
+
+  if (!value) {
+    if (input.name === "name") errorMsg = dict.errNameRequired;
+    if (input.name === "email") errorMsg = dict.errEmailRequired;
+    if (input.name === "message") errorMsg = dict.errMessageRequired;
+  } else if (input.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+    errorMsg = dict.errEmailInvalid;
+  }
+
+  field.classList.toggle("has-error", Boolean(errorMsg));
+  input.setAttribute("aria-invalid", String(Boolean(errorMsg)));
+  errorEl.textContent = errorMsg;
+  return !errorMsg;
+}
+
+if (contactForm) {
+  const inputs = contactForm.querySelectorAll("input, textarea");
+  inputs.forEach((input) => {
+    input.addEventListener("blur", () => validateField(input));
+    input.addEventListener("input", () => {
+      if (input.closest(".form-field").classList.contains("has-error")) {
+        validateField(input);
+      }
+    });
+  });
+
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const isValid = Array.from(inputs).every((input) => validateField(input));
+    if (!isValid) {
+      const firstInvalid = contactForm.querySelector('[aria-invalid="true"]');
+      firstInvalid?.focus();
+      return;
+    }
+
+    const name = encodeURIComponent(contactForm.name.value.trim());
+    const email = encodeURIComponent(contactForm.email.value.trim());
+    const message = encodeURIComponent(contactForm.message.value.trim());
+    formStatus.textContent = translations[currentLang].formSuccess;
+    window.location.href = `mailto:vicky.sanjurjo.isla@gmail.com?subject=Contacto%20web%20-%20${name}&body=De:%20${name}%20(${email})%0A%0A${message}`;
+  });
+}
+
 // Inicialización
 document.getElementById("year").textContent = String(new Date().getFullYear());
 applyLanguage(currentLang, currentSection);
