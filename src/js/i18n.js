@@ -28,7 +28,7 @@ export const translations = {
       "Mi prioridad por encima de todo es la privacidad de los clientes y usuarios, diseñando soluciones que respetan y protegen sus datos en cada etapa.",
     skillsTitle: "Tecnologías habituales",
     contactKicker: "Contacto",
-    contactTitle: "¿Trabajamos juntas?",
+    contactTitle: "¿Trabajamos juntos?",
     contactDesc:
       "Si tienes un proyecto en mente, una oportunidad laboral o simplemente quieres charlar sobre tecnología, escríbeme.",
     footerNote: "Diseñado y desarrollado con código limpio.",
