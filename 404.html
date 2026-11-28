@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Victoria Sanjurjo</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="Victoria Sanjurjo">
+        <span class="brand-mark">VS</span>
+        <span class="brand-name">Victoria Sanjurjo</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow" id="err-eyebrow">Error 404</p>
+        <h1 class="hero-title" id="err-title">Página no encontrada.</h1>
+        <p class="hero-subtitle" id="err-subtitle">
+          La ruta que buscas no existe o fue movida. Puedes volver al inicio para ver mis proyectos y formas de contacto.
+        </p>
+        <div class="hero-cta">
+          <a href="/" class="btn btn-primary" id="err-cta">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Victoria Sanjurjo</p>
+    </div>
+  </footer>
+
+  <script>
+    const lang = localStorage.getItem("vs_lang") === "en" ? "en" : "es";
+    if (lang === "en") {
+      document.documentElement.lang = "en";
+      document.title = "404 — Victoria Sanjurjo";
+      document.getElementById("err-title").textContent = "Page not found.";
+      document.getElementById("err-subtitle").textContent =
+        "The page you are looking for does not exist or has been moved. You can return home to view my projects and contact details.";
+      document.getElementById("err-cta").textContent = "Back to home";
+    }
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+  </script>
+</body>
+</html>
